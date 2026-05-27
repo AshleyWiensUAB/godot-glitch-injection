@@ -1,0 +1,12 @@
+[submodule "godot-tps-buggy"]
+	path = godot-tps-buggy
+	url = https://github.com/AshleyWiensUAB/godot-tps-buggy.git
+[submodule "godot-platformer-demo"]
+	path = godot-platformer-demo
+	url = https://github.com/AshleyWiensUAB/godot-platformer-demo.git
+[submodule "godot-spaceship-demo-buggy"]
+	path = godot-spaceship-demo-buggy
+	url = https://github.com/AshleyWiensUAB/godot-spaceship-demo-buggy.git
+[submodule "Cogito"]
+	path = Cogito
+	url = https://github.com/AshleyWiensUAB/Cogito_Buggy.git
